@@ -1,3 +1,0 @@
-This is a forked repository. Have a look at
-        "dkastl's pgRouting-Workshop wiki":/dkastl/pgRouting-Workshop
-        for more information.
