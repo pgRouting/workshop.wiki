@@ -1,0 +1,42 @@
+
+**IMPORTANT**
+- Only publish on the new language the 100% translated files
+- Transifex only has the files in `master` branch
+
+
+This instructions are based on the Japanese language
+
+# go to master branch
+```
+git checkout master
+```
+# Download and review the translation
+## Download the Japanese translations
+From the root of the repository
+```
+bash tools/transifex/download_translation.sh ja
+```
+## Build the Japanese documentation
+```
+bash tools/transifex/build_translations.sh ja
+```
+## Preview the generated translation
+The generated documentation can be found on `_build/doc/html/ja`, Use your favorite browser
+
+# Add the translation to the workshop site
+```
+git checkout gh-pages
+```
+## Copy the documentation to the 
+```
+cp -r _build/doc/html/ja 2.5
+```
+## Edit the English index file
+```
+<ul>
+         <li class="toctree-l1"><a class="reference internal" href="2.5/en/index.html">FOSS4G 2018 Dar Es Salaam</a>
+                                                    <a class="reference internal" href="dev/2.5/index.html">[ja]</a> </li>
+
+
+
+
