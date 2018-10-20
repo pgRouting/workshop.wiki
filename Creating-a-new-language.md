@@ -39,7 +39,17 @@ If its the first additional language, add the lines to the html list that corres
      <a class="reference internal" href="2.5/ja/index.html">日本語</a>
 </li>
 ```
-Additional languages are added to that section.
+- Additional languages are added to that section.
+- Do the same for each `<lang>-index.html` found.
+
+# Create a new `<lang>-index.html` file
+
+```
+cp index.html ja-index.html
+```
+- Translate manually to Japanese
+- Change `en` to `ja` where it applies
+
 
 
 
