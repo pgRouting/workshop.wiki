@@ -27,15 +27,22 @@ The generated documentation can be found on `_build/doc/html/ja`, Use your favor
 ```
 git checkout gh-pages
 ```
-## Copy the documentation to the 
+## Copy the documentation to the latest version directory
 ```
 cp -r _build/doc/html/ja 2.5
 ```
-## Edit the English index file
+## Edit the `index.html`
+If its the first additional language, add the lines to the html list that corresponds to the version: 
 ```
-<ul>
-         <li class="toctree-l1"><a class="reference internal" href="2.5/en/index.html">FOSS4G 2018 Dar Es Salaam</a>
-                                                    <a class="reference internal" href="dev/2.5/index.html">[ja]</a> </li>
+<li>
+     <a class="reference internal" href="2.5/en/index.html">English</a> ,
+     <a class="reference internal" href="2.5/ja/index.html">日本語</a>
+</li>
+```
+Additional languages are added to that section.
+
+
+
 
 
 
