@@ -39,7 +39,7 @@ git push
 ```
 
 
-# When its the first time the language is added for the version
+# Add new language to the workshop version
 1. Edit the `index.html` and
 add the lines to the html list that corresponds: 
 ```
@@ -58,7 +58,7 @@ git commit -a -m '<meaningful message>'
 git push
 ```
 
-# When its the first time the language is added
+# Add new language to workshop
 1. Edit `index.html` and add the new language,
 
 ```
