@@ -31,6 +31,15 @@ git checkout gh-pages
 ```
 cp -r _build/doc/html/ja 2.5
 ```
+## add, commit & push
+```
+git add 2.5/ja
+git commit -m '<meaningful message>'
+git push
+```
+
+
+# If is first time the language is added for that 2.5 version
 ## Edit the `index.html`
 If its the first additional language, add the lines to the html list that corresponds to the version: 
 ```
