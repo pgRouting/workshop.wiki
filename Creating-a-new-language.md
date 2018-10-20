@@ -2,10 +2,8 @@
 **IMPORTANT**
 - Only publish on the new language the 100% translated files
 - Transifex only has the files in `master` branch
-
-
-This instructions are based on the Japanese language
-All instructions & directory trajectories are from the `root` of the repository
+- This instructions are based on the Japanese language
+- All instructions & directory trajectories are from the `root` of the repository
 
 # Prepare the Japanese documentation
 1. Go to master branch
